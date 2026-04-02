@@ -1,0 +1,16 @@
+-- ============================================================
+-- Seed: Usuarios iniciales
+-- ============================================================
+-- NOTA: Primero debes crear los usuarios en Supabase Auth Dashboard
+-- (Authentication > Users > Add User) con email/password.
+-- Luego copia sus UUIDs aquí para crear los profiles.
+--
+-- Ejemplo (reemplaza los UUIDs con los reales):
+--
+-- INSERT INTO profiles (id, email, nombre, rol) VALUES
+--   ('uuid-admin-1', 'renzo.arostica@cygnus.cl', 'Renzo Arostica', 'admin'),
+--   ('uuid-admin-2', 'jorge.besnier@cygnus.cl', 'Jorge Besnier', 'admin'),
+--   ('uuid-sup-1', 'ignaciocorroteab@gmail.com', 'Ignacio Corrotea', 'supervisor'),
+--   ('uuid-sup-2', 'john.morales@cygnus.cl', 'John Morales', 'supervisor'),
+--   ('uuid-sup-3', 'rolando.vigneau@cygnus.cl', 'Rolando Vigneau', 'supervisor'),
+--   ('uuid-sup-4', 'cristian.pinto@cygnus.cl', 'Cristian Pinto', 'supervisor');
